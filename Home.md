@@ -30,7 +30,8 @@ Navigate to http://localhost:3000/secret in the browser and see the following re
 Navigate to http://localhost:3000/readme in the browser and see the following response:
 [[/readme.PNG|readme]]
 
-Import the jsonwebtoken node module to generate and validate jwts:
+Import the jsonwebtoken node module to generate and validate jwt
+
 $ npm install --save jsonwebtoken
 
 Create a /jwt endpoint to create a jwt token which is signed using a private key
@@ -40,9 +41,11 @@ When we navigate to http://localhost:3000/jwt in our browser a valid JSON Web To
 [[/jwt.PNG|jwt]]
 
 Adding a function isAuthorized to verify the jwt and add the function as a middleware to the endpoint /secret
+
 app.get('/secret', isAuthorized, (req, res) => res.json({"message": "This is secret. Dont Share it"}));
 
-Now as we have set authorization header to the endpoint /secret we should not be able to access the endpoint without the jwt token. Executing /secret without jwt returns as not authorized
+Now as we have set authorization header to the endpoint /secret we should not be able to access the endpoint without the jwt token. Executing /secret without jwt returns as not authorized.
+
 So lets hit this endpoint with a curl command, adding the Authorization header and set it to jwt along with a valid JWT retrieved from our /jwt endpoint.
 [[/Final.PNG|Final]]
 
