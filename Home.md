@@ -19,7 +19,9 @@ $ npm install express --save
 Creating simple application that returns Hello World!
 $node index.js
 [[/simpleApp.PNG|simpleApp]]
+
 When you navigate to http://localhost:3000/ in your browser and you will see your application returning the expected Hello World!
+[[/HelloWorld.PNG|HelloWorld]]
 
 Creating endpoints /secret, /readme
 [[/endpoints.PNG|endpoints]]
