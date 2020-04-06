@@ -6,7 +6,7 @@ To add JWT Authentication to the middleware functions to ensure only authorized 
 **Prerequisites**:
 
 NodeJS installed
-Visual Studio Code editor
+Intellij IDEA
 
 **Implementation**:
 
