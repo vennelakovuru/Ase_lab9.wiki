@@ -13,4 +13,5 @@ Creating a simple REST API in NodeJS that uses Express.JS.
 Install the express.js Node Module
 $ npm install express --save
 Creating simple application that returns Hello World!
-
+$node index.js
+[[/simpleApp.PNG|simpleApp]]
